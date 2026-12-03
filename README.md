@@ -1,10 +1,9 @@
 # Bonjour / Bonsoir 👋
 
 Je m'appelle **Nathan Plouvin**.  
-🎯 Je suis à la recherche d’un **stage de *8 à 10 semaines***, à partir du **14 avril 2026**.
 
 ## 🎓 Parcours
-Actuellement en **2ᵉ année de *BUT Informatique*** (Bachelor Universitaire de Technologie),  
+Actuellement en **3ᵉ année de *BUT Informatique*** (Bachelor Universitaire de Technologie),  
 je développe mes **compétences** en *développement web*, *programmation* et *gestion de bases de données*.
 
 ## 🛠️ Compétences techniques
